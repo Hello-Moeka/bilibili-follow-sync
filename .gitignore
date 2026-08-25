@@ -1,4 +1,6 @@
 bilibili_cookies.json
+guild_cookies.json
+guild_cookie.txt
 *.xlsx
 *.xls
 __pycache__/
