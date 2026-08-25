@@ -42,3 +42,7 @@
 - 每次操作间隔 2 秒，防止触发风控。
 - `bilibili_cookies.json`、`guild_cookies.json`、`guild_cookie.txt` 包含登录凭证，请勿泄露。
 - Cookie 过期后会自动要求重新扫码。
+
+## 许可证
+
+本项目基于 [GPL-3.0](LICENSE) 协议开源。
