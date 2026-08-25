@@ -1,0 +1,4 @@
+{
+  "description": "这些UID将被完全跳过",
+  "exclude_uids": [""]
+}
